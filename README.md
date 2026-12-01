@@ -49,10 +49,8 @@ Not just a feature builder — focused on laying foundations other developers ca
 | --- | --- | --- | --- |
 | **Personal Portfolio** | My personal portfolio built with React, Vite, Tailwind CSS, GSAP & Framer Motion featuring Stack Matrix UI, project case studies & CLI terminal | 🔗 [View](https://tushar-vagh.github.io/My_Portfolio/) | 📂 [GitHub](https://github.com/Tushar-Vagh/My_Portfolio) |
 | **Finlytics Dashboard** | Finance analytics dashboard with charts, insights, role-based UI, and advanced filtering | 🔗 [View](https://finlytics54.netlify.app) | 📂 [GitHub](https://github.com/Tushar-Vagh/Finlytics--profesional-financial-dashboard) |
-| **Police Bharati 2026 System** | Real-world recruitment management system for candidate registration, verification, and physical test tracking, deployed across multiple districts | 🔗 Deployed (Beed, Ahilyanagar, Washim, Kolhapur) | 📂 [GitHub](https://github.com/Tushar-Vagh/PoliceBharati) |
-| **Loan Origination System** | Enterprise-level loan management system with multi-step forms, PDF generation, and structured workflow | — | 📂 [GitHub](https://github.com/Tushar-Vagh/Loan-Origination-System) |
 | **StackOverflow Clone** | Gamified Q&A platform with voting system, points, and trophies | 🔗 [View](https://stackoverflow98.netlify.app/) | 📂 [GitHub](https://github.com/Tushar-Vagh/Stackoverflow) |
-| **Task Management App** | Full-stack app with JWT authentication, CRUD operations, and responsive UI | — | 📂 [GitHub](https://github.com/Tushar-Vagh/Fullstack-Task-Management-Application) |
+| **Task Management App** | Full-stack app with JWT authentication, CRUD operations, and responsive UI | [view](https://tushar-to-do-list.netlify.app/) | 📂 [GitHub](https://github.com/Tushar-Vagh/Fullstack-Task-Management-Application) |
 
 ---
 
